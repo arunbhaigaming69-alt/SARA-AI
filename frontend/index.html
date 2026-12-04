@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sara</title>
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" content="#00ffff">
+<meta name="mobile-web-app-capable" content="yes">
+</head>
+<body>
+<header><h1>S.A.R.A</h1><p>PERSONAL AI AGENT</p></header>
+
+<div class="core">
+  <div class="ring r1"></div>
+  <div class="ring r2"></div>
+  <div class="center" id="orb"></div>
+</div>
+<p class="core-text" id="core-text">SARA READY</p>
+
+<div class="status">
+  <h2>SYSTEM STATUS</h2>
+  <div class="row"><span>AI ENGINE</span><b class="on">ONLINE</b></div>
+  <div class="row"><span>MEMORY</span><b class="on">ACTIVE</b></div>
+  <div class="row"><span>WAKE WORD</span><b id="wake-status" class="off">OFF</b></div>
+</div>
+
+<div class="chat" id="chat"></div>
+
+<div class="input-area">
+  <input id="msg" placeholder="Ask Sara...">
+  <button id="send">SEND</button>
+  <button id="mic-btn">MIC</button>
+  <button id="cam-btn">PHOTO</button>
+  <button id="wake-btn">HEY SARA</button>
+  <button id="lang-btn">EN</button>
+  <button id="clear-btn">CLEAR</button>
+  <input id="img-input" type="file" accept="image/*" style="display:none">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
