@@ -10,9 +10,6 @@
     {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png"}
   ]
 }
-For icons, make two plain square PNG images in Canva, 192 by 192 and 512 by 512, black background with a cyan circle. Name them icon-192.png and icon-512.png and upload them into the frontend folder using Add file, Upload files.
-Step 5: script.js (Sara's brain)
-Create frontend/script.js and paste this. It is long, so paste all of it.
 // ===== SARA: key, models, memory =====
 let API_KEY = localStorage.getItem('sara_key');
 if (!API_KEY) {
