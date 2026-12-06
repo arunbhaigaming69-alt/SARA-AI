@@ -6,7 +6,7 @@ if (!API_KEY) {
   if (API_KEY) localStorage.setItem('sara_key', API_KEY.trim());
 }
 // Model names change often. If you get a 'model not found' error, check aistudio.google.com for current names and edit this list.
-const MODELS = ['gemini-3.5-flash-lite','Gemini 3.5 Flash-Lite]';
+const MODELS = [''gemini-3.5-flash-lite', 'gemini-3.8-flash']';
 const SYSTEM = 'You are Sara, a warm, concise personal voice assistant for Shiva. Reply in 1 to 3 short spoken-style sentences. If the user speaks Telugu, reply in Telugu. No markdown, no emojis.';
 
 let MEMORY = [];
